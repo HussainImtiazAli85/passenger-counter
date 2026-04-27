@@ -1,0 +1,112 @@
+:root {
+    --bg-purple-1: #3f1d7a;
+    --bg-purple-2: #6f42c1;
+    --bg-purple-3: #a986ff;
+    --card: rgba(255, 255, 255, 0.93);
+    --text-main: #1f1238;
+    --text-muted: #5e4a88;
+    --accent: #5c2ccf;
+    --accent-strong: #4a22a8;
+    --accent-soft: #efe6ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+    color: var(--text-main);
+    background:
+        radial-gradient(circle at 15% 15%, rgba(255, 255, 255, 0.16), transparent 40%),
+        radial-gradient(circle at 80% 90%, rgba(255, 255, 255, 0.2), transparent 45%),
+        linear-gradient(135deg, var(--bg-purple-1), var(--bg-purple-2) 55%, var(--bg-purple-3));
+}
+
+.counter-card {
+    width: min(460px, 100%);
+    padding: 32px 26px;
+    border-radius: 20px;
+    text-align: center;
+    background: var(--card);
+    border: 1px solid rgba(110, 70, 197, 0.25);
+    box-shadow: 0 24px 60px rgba(28, 12, 58, 0.35);
+}
+
+.eyebrow {
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+h1 {
+    margin: 10px 0 8px;
+    font-size: clamp(1.65rem, 4vw, 2rem);
+    font-weight: 800;
+}
+
+h2 {
+    margin: 0 0 24px;
+    font-size: clamp(3rem, 10vw, 4.4rem);
+    line-height: 1;
+    color: var(--accent);
+}
+
+.actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 0.98rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+#increment-btn {
+    color: white;
+    background: linear-gradient(120deg, var(--accent), var(--accent-strong));
+    box-shadow: 0 10px 22px rgba(83, 42, 177, 0.28);
+}
+
+#save-btn {
+    color: var(--accent-strong);
+    background: var(--accent-soft);
+    border: 1px solid rgba(92, 44, 207, 0.25);
+}
+
+#save-el {
+    margin: 20px 0 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+@media (max-width: 480px) {
+    .counter-card {
+        padding: 24px 18px;
+        border-radius: 16px;
+    }
+}
+

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>People Counter</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <main class="counter-card">
+            <p class="eyebrow">Venue Dashboard</p>
+            <h1>People Entered</h1>
+            <h2 id="count-el">0</h2>
+
+            <div class="actions">
+                <button id="increment-btn" onclick="increment()">Increment</button>
+                <button id="save-btn" onclick="save()">Save Count</button>
+            </div>
+
+            <p id="save-el">Previous entries: </p>
+        </main>
+        <script src="index.js"></script>
+    </body>
+</html>
